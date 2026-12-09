@@ -2,7 +2,7 @@
 
 # 🎯 PMS Pro
 
-https://pms-project-qax4.vercel.app/login
+This is the small part of the actual project
 
 **Performance, goals and probation in one place, for employees, managers and HR, with an AI helper that drafts reviews from real records.**
 
